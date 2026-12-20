@@ -2,21 +2,21 @@
 
 A three-page Power BI report for the Talent Acquisition team. Source: `data/recruitment_clean.csv`.
 
-## Page 1 — Executive Funnel (leadership view)
+## Page 1 - Executive Funnel (leadership view)
 
 - **KPI cards:** Total applications, Hires, Applied→Hire %, Median time-to-hire, Cost per hire, Offer acceptance %.
 - **Funnel visual:** Applied → Screened → Assessment → Interview → Offer → Hired.
 - **Line chart:** Monthly applications vs hires.
 - **Slicers:** Department, Region, Date range.
 
-## Page 2 — Channel ROI (budget view)
+## Page 2 - Channel ROI (budget view)
 
 - **Scatter:** Hire rate (y) vs Cost per hire (x), bubble = applications, by `source_channel`.
 - **Clustered bar:** Total spend by channel with hires overlaid.
 - **Matrix:** Channel × Department hire rate heatmap.
 - **Card:** Cheapest and most expensive cost-per-hire channel.
 
-## Page 3 — Operations (recruiter view)
+## Page 3 - Operations (recruiter view)
 
 - **Bar:** Time-to-hire by department and job level.
 - **Table:** Recruiter scorecard (reqs, hires, avg days-to-hire, spend).
