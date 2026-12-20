@@ -8,7 +8,7 @@
 
 ---
 
-## The short version
+## Summary
 
 **The problem.** Helios spends about **$4.6M a year** on recruiting, but nobody can say which channels pay off, where good candidates are lost, or why hiring takes so long.
 
