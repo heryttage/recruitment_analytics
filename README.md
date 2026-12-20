@@ -50,7 +50,7 @@ Offer acceptance rate: **81.2%**. Time to hire: median 46 days, 90th percentile 
 
 ---
 
-## For technical readers
+## How it was built
 
 - **Stack:** Python (pandas, NumPy, Matplotlib), SQL (PostgreSQL), Power BI design.
 - **Data cleaning:** the raw file is deliberately messy. I removed 22 duplicates, standardised channel and department text, nulled 5 impossible dates, replaced negative experience values with the median for that job level, and labelled missing region and education as "Unknown" instead of dropping rows.
