@@ -1,4 +1,4 @@
-# Data Dictionary — Recruitment Applications
+# Data Dictionary - Recruitment Applications
 
 One row = one job application moving through the Helios hiring funnel.
 
@@ -21,7 +21,7 @@ One row = one job application moving through the Helios hiring funnel.
 | `interview_rounds` | int | Number of interview rounds reached (0 if none) | 2 |
 | `offer_extended` | boolean | An offer was made | TRUE / FALSE |
 | `offer_accepted` | boolean | Candidate accepted the offer | TRUE / FALSE |
-| `hired` | boolean | Final outcome — joined the company | TRUE / FALSE |
+| `hired` | boolean | Final outcome - joined the company | TRUE / FALSE |
 | `final_stage` | string | Furthest stage reached | Applied, Screened, Assessment, Interview, Offer, Hired |
 | `rejection_reason` | string | Why/where the candidate exited (NULL if hired) | Rejected at Screening, Failed Assessment, Offer Declined |
 | `time_to_hire_days` | int | Days from application to hire (NULL unless hired) | 41 |
